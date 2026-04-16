@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/popx/static/css/main.df23f600.css",
+    "main.js": "/popx/static/js/main.2ff12542.js",
+    "static/js/453.b51262cd.chunk.js": "/popx/static/js/453.b51262cd.chunk.js",
+    "index.html": "/popx/index.html",
+    "main.df23f600.css.map": "/popx/static/css/main.df23f600.css.map",
+    "main.2ff12542.js.map": "/popx/static/js/main.2ff12542.js.map",
+    "453.b51262cd.chunk.js.map": "/popx/static/js/453.b51262cd.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.df23f600.css",
+    "static/js/main.2ff12542.js"
+  ]
+}
